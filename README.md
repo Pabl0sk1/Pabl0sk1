@@ -1,70 +1,41 @@
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Pabl0sk1&label=Visitas&color=blueviolet&style=for-the-badge" alt="Visitas al perfil">
-  <img src="https://img.shields.io/github/followers/Pabl0sk1?label=Seguidores&style=for-the-badge" alt="Seguidores">
-  <br/>
-  <h1>👋 Hola! Soy Pablo M. Ocampos</h1>
-  <p>💻 Desarrollador Full Stack · Cofundador de ELBRUX · Alto Paraná, Paraguay</p>
-  <img src="https://readme-typing-svg.demolab.com?color=00F7FF&center=true&vCenter=true&lines=Full+Stack+Developer;Python+%2B+FastAPI;React+%2B+PostgreSQL;Sistemas+empresariales+en+produccion;Espa%C3%B1ol+%C2%B7+English+%C2%B7+Portugu%C3%AAs" alt="Full Stack Developer, Python + FastAPI, React + PostgreSQL, sistemas empresariales en producción, español, inglés y portugués">
-  <br/><br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner-light.png" alt="Pablo M. Ocampos, Full Stack Developer. Python, FastAPI, React, PostgreSQL y Java" width="100%">
+</picture>
 
-  [![Portfolio](https://img.shields.io/badge/Portfolio-portfolio--pabl0sk1-0EA5E9?style=for-the-badge&logo=astro&logoColor=white)](https://portfolio-pabl0sk1.netlify.app)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pablo-m-ocampos-b48374381/)
-  [![Disponible](https://img.shields.io/badge/Disponible-Remoto_(GMT--3)-10B981?style=for-the-badge)](https://portfolio-pabl0sk1.netlify.app/#contactar)
+<p>
+  <a href="https://portfolio-pabl0sk1.netlify.app"><img src="https://img.shields.io/badge/Portfolio-1e293b?style=flat-square&logo=astro&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/pablo-m-ocampos-b48374381/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:pablo.mk.ocampos@gmail.com"><img src="https://img.shields.io/badge/Email-1e293b?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://elbrux.com"><img src="https://img.shields.io/badge/ELBRUX-1e293b?style=flat-square" alt="ELBRUX"></a>
+</p>
 
-</div>
+Construyo sistemas de negocio de punta a punta: hablo con el cliente, diseño la solución, la desarrollo y la mantengo en producción. Cofundador de **ELBRUX**, software para pymes de Paraguay.
 
----
+<sub><b>EN</b> · Full stack developer from Paraguay. I build business systems end to end: payroll, e-invoicing and parking. Open to remote work (GMT-3).</sub>
 
-<div align="center">
-  <h2>🚀 Sobre mí</h2>
-  <blockquote align="left">Desarrollador Full Stack con más de 2 años de experiencia profesional y programando desde 2020. Construyo <b>sistemas de gestión para empresas</b>: la clase de software que un equipo usa todos los días para trabajar, con <b>Python y FastAPI</b> en el backend y <b>React, PostgreSQL y Docker</b> en el resto. Cofundé <b>ELBRUX</b> junto a un socio, un emprendimiento de software a medida para pymes donde llevamos cada producto de punta a punta, desde el relevamiento con el cliente hasta el despliegue y el soporte, con sistemas que hoy corren en producción.</blockquote>
-</div>
+### En producción
 
-```json
-{
-  "rol": "Cofundador y Desarrollador Full Stack · ELBRUX",
-  "email": "pablo.mk.ocampos@gmail.com",
-  "ubicacion": "Alto Paraná, Paraguay",
-  "modalidad": ["Remoto (GMT-3)", "Presencial en Alto Paraná"],
-  "idiomas": ["Español", "Português", "English"],
-  "stack": ["Python", "FastAPI", "React", "PostgreSQL", "Docker"],
-  "foco": ["SaaS multi-tenant", "Sistemas empresariales", "Automatización de procesos"],
-  "enProduccion": true
-}
-```
+| Sistema | Qué hace | Stack |
+|---|---|---|
+| **RRHH y sueldos** | Liquida sueldos según la normativa paraguaya (IPS, aguinaldo, horas extra, recibos en PDF con QR) y marca asistencia con reconocimiento facial | Python · FastAPI · React · PostgreSQL |
+| **Estacionamiento** | Registra entradas y salidas con una cámara lectora de patentes | Python · FastAPI · React |
+| **Facturación electrónica SIFEN** | Servicio que usan los sistemas para emitir documentos electrónicos, validado contra los esquemas oficiales, con 734 tests | Python · FastAPI |
+| **Librería común** | Login con MFA, roles y aislamiento de datos entre empresas para todos los sistemas, con 156 tests | Python · PostgreSQL |
 
----
+<sub>Los repositorios de los sistemas son privados. Capturas y detalles en el [portfolio](https://portfolio-pabl0sk1.netlify.app).</sub>
 
-<div align="center">
-  <h2>🛠️ Stack Tecnológico</h2>
-  <p><i>Ordenado por uso real en proyectos y puestos, no por preferencia.</i></p>
+### Experiencia
 
-  | Nivel | Tecnologías |
-  |---|---|
-  | **Stack principal** | <img src="https://skillicons.dev/icons?i=python,fastapi,react,tailwind,nodejs,postgres,docker,git&theme=light" alt="Python, FastAPI, React, Tailwind, Node.js, PostgreSQL, Docker, Git"> |
-  | **También trabajo con** | <img src="https://skillicons.dev/icons?i=java,kotlin,spring,mysql,angular,bootstrap,ts,js,html,css,sqlite,firebase,nextjs,prisma,opencv&theme=light" alt="Java, Kotlin, Spring Boot, MySQL, Angular, Bootstrap, TypeScript, JavaScript, HTML, CSS, SQLite, Firebase, Next.js, Prisma, OpenCV"><br/><img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white" alt="Fastify"> <img src="https://img.shields.io/badge/REST_API-0EA5E9?style=flat-square" alt="REST API"> <img src="https://img.shields.io/badge/JWT-D63AFF?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT"> <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=mediapipe&logoColor=white" alt="MediaPipe"> |
-  | **Herramientas** | <img src="https://skillicons.dev/icons?i=github,postman,vscode,eclipse,vite,astro,bash,powershell,netlify&theme=light" alt="GitHub, Postman, VS Code, Eclipse, Vite, Astro, Bash, PowerShell, Netlify"><br/><img src="https://img.shields.io/badge/ClickUp-7B68EE?style=flat-square&logo=clickup&logoColor=white" alt="ClickUp"> <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude"> <img src="https://img.shields.io/badge/Oracle_Cloud-C74634?style=flat-square" alt="Oracle Cloud"> |
+- **ELBRUX** · Cofundador y Desarrollador Full Stack · 2026 – hoy
+- **Biosafras Group** · Analista de Sistemas y Desarrollador Full Stack · 2025 – 2026: ERP interno con Java, Spring Boot y React, automatizaciones con n8n
+- **Cooperativa Ayacapé** · Desarrollador de Software · 2023 – 2024: sistemas financieros con GeneXus, Java y Oracle SQL
 
-</div>
+### Stack
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.png">
+  <img src="assets/stack-light.png" alt="Backend: Python, FastAPI, Java, Spring Boot, Node.js. Frontend: React, TypeScript, JavaScript, Tailwind, Next.js. Datos: PostgreSQL, MongoDB, SQLite, Prisma, n8n. Infraestructura: Docker, Linux, Git, GitHub, Postman" width="100%">
+</picture>
 
-<div align="center">
-  <h2>🎯 En qué trabajo</h2>
-
-  | Área | Descripción |
-  |---|---|
-  | 🏢 Sistemas empresariales | Aplicaciones multi-tenant tipo ERP y SaaS, con el aislamiento entre empresas en la base de datos |
-  | 🔗 Integración de APIs | Conexión entre servicios, sistemas contables y plataformas de terceros |
-  | ⚙️ Automatización de procesos | Flujos de trabajo, sincronización de datos y tareas programadas |
-  | 📊 Datos y reportes | Métricas operativas, dashboards y análisis para tomar decisiones |
-
-</div>
-
----
-
-<div align="center">
-  <i>💡 "Transformando procesos complejos en soluciones simples y eficientes"</i>
-  <p>by Pabl0sk1 ⚡</p>
-  <img src="https://raw.githubusercontent.com/Pabl0sk1/Pabl0sk1/output/snake-dark.svg" alt="Animación de la serpiente sobre el gráfico de contribuciones">
-</div>
+<sub>Español · English · Português — Hernandarias, Alto Paraná, Paraguay</sub>
