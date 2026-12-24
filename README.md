@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" alt="Pablo M. Ocampos, Full Stack Developer. Python, FastAPI, React, PostgreSQL y Java" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-2.png">
+  <img src="assets/banner-light-2.png" alt="Pablo M. Ocampos, Full Stack Developer. Python, FastAPI, React, PostgreSQL y Java" width="100%">
 </picture>
 
 <p>
@@ -34,8 +34,8 @@ Construyo sistemas de negocio de punta a punta: hablo con el cliente, diseño la
 ### Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.png">
-  <img src="assets/stack-light.png" alt="Backend: Python, FastAPI, Java, Spring Boot, Node.js. Frontend: React, TypeScript, JavaScript, Tailwind, Next.js. Datos: PostgreSQL, Firebase, SQLite, Prisma, n8n. Infraestructura: Docker, Linux, Git, GitHub, Postman" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark-2.png">
+  <img src="assets/stack-light-2.png" alt="Backend: Python, FastAPI, Java, Spring Boot, Node.js. Frontend: React, TypeScript, JavaScript, Tailwind, Next.js. Datos: PostgreSQL, Firebase, SQLite, Prisma, n8n. Infraestructura: Docker, Linux, Git, GitHub, Postman" width="100%">
 </picture>
 
 <sub>Español · English · Português — Hernandarias, Alto Paraná, Paraguay</sub>
